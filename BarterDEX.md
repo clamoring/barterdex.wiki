@@ -19,9 +19,7 @@ What kinds of fees apply?
 What other exchanges exist?
 
 How do I use it?
-
-It's a fairly straightforward and intuitive UI.
-![Screenshot](https://imgur.com/a/l7fY4)
+It's a very straightforward and intuitive[UI](https://i.imgur.com/4n8ac1B.png)
 
 How fast is it?
 
