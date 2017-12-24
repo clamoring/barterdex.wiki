@@ -1,6 +1,6 @@
 ### original text
 
-```What is Hush?
+What is Hush?
 Hush is a private implementation of the "Zerocash" protocol forked from [Zcash].
 
 Based on Bitcoin's code, it intends to offer a far higher standard of privacy through a sophisticated zero-knowledge proving scheme that preserves confidentiality of transaction metadata.
@@ -19,4 +19,4 @@ We will always consider your thoughts and ideas if they are beneficial for Hush 
 
 Cryptocurrencies are decentralized from governments but if the community can't be a part of any decisions, is it really decentralized?
 
-With Hush your voice always matters, your contributions are always appreciated and we are always grateful for any kind of support.```
+With Hush your voice always matters, your contributions are always appreciated and we are always grateful for any kind of support.
