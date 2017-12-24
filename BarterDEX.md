@@ -7,16 +7,19 @@ BarterDEX is a cryptocurrency exchange developed by [Komodo](https://www.komodop
 Example: Bob wants to sell Alice some HUSH for some of Alice’s KMD. Bob and Alice are strangers. Using BarterDEX, Bob sends his HUSH. As long as Alice sends her KMD within the agreed upon timeframe the exchange is complete. But if Alice fails to uphold her end of the agreement, Bob’s HUSH is returned to him.
 
 ### How do I get it?
-
-### How do I use it?
-
-### How fast is it?
+You can sign up on [Komodo's site](https://www.komodoplatform.com/en/technology/barterdex) to be notified when it is released.
 
 ### What currencies are supported?
 There are dozens of currencies that are supported including, but not limited to:
 HUSH, LTC, KMD,
 
-### What kinds of fees apply?
+
+What kinds of fees apply?
 
 What other exchanges exist?
+
+How do I use it?
+
+How fast is it?
+
 
