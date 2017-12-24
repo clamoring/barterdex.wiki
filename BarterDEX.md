@@ -13,7 +13,8 @@ Example: Bob wants to sell Alice some HUSH for some of Alice’s KMD. Bob and Al
 ### How fast is it?
 
 ### What currencies are supported?
-BTC, LTC, KMD,
+There are dozens of currencies that are supported including, but not limited to:
+HUSH, LTC, KMD,
 
 ### What kinds of fees apply?
 
