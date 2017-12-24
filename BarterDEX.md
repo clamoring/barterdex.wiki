@@ -9,7 +9,7 @@ Example: Bob wants to sell Alice some HUSH for some of Alice’s KMD. Bob and Al
 ### How do I get it?
 You can sign up on [Komodo's site](https://www.komodoplatform.com/en/technology/barterdex) to be notified when it is released.
 
-You can also monitor their[release page](https://github.com/SuperNETorg/BarterDEX/releases).
+You can also monitor their [release page](https://github.com/SuperNETorg/BarterDEX/releases).
 
 ### What currencies are supported?
 There are dozens of currencies that are supported. Some of the big players are KMD, HUSH, and LTC. 
