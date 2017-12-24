@@ -10,20 +10,16 @@ Example: Bob wants to sell Alice some HUSH for some of Alice’s KMD. Bob and Al
 You can sign up on [Komodo's site](https://www.komodoplatform.com/en/technology/barterdex) to be notified when it is released.
 
 ### What currencies are supported?
-There are dozens of currencies that are supported including, but not limited to:
-HUSH, LTC, KMD,
+There are dozens of currencies that are supported. Some of the big players are KMD, HUSH, and LTC. You can find the up to date list [here](https://raw.githubusercontent.com/SuperNETorg/BarterDEX/master/assets/coins.json). 
 
-updated list: https://raw.githubusercontent.com/SuperNETorg/BarterDEX/master/assets/coins.json
+### How do I use it?
+It's a very straightforward and intuitive UI. Here's an image of what you can expect.
+
+<img src=https://i.imgur.com/4n8ac1B.png>
 
 What kinds of fees apply?
 
 What other exchanges exist?
-
-How do I use it?
-It's a very straightforward and intuitive
-
-<img src=https://i.imgur.com/4n8ac1B.png>
-
 
 How fast is it?
 
