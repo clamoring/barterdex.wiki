@@ -2,9 +2,9 @@
 
 ### What is it?
 
-BarterDEX is a cryptocurrency exchange developed by Komodo (white paper) that allows you to exchange one cryptocurrency for another - just as you would exchange paper money in a currency exchange in an airport - using a technology called Atomic Swapping. This allows buyers and sellers to perform exchanges directly (P2P) rather than through a centralized exchange. In the most simple terms it acts as a sort of escrow.
+BarterDEX is a cryptocurrency exchange developed by [Komodo](https://www.komodoplatform.com/en) ([white paper here](https://www.komodoplatform.com/en/technology/whitepapers/BarterDEX-Whitepaper-v0.4.pdf)) that allows you to exchange one cryptocurrency for another, just as you would exchange paper money in a currency exchange in an airport. It does this using a technology called Atomic Swapping. Atomic Swapping allows buyers and sellers to perform exchanges directly (Peer 2 Peer) rather than through a centralized exchange. In the most simple terms, it acts as a sort of escrow.
 
-Example: Bob wants to sell Alice some HUSH for some of Alice’s BTC. Bob and Alice are strangers. Using BarterDEX, Bob sends his HUSH. As long as Alice sends her BTC within the allotted timeframe the exchange is complete. But if Alice fails to uphold her end of the agreement, Bob’s HUSH is returned to him.
+Example: Bob wants to sell Alice some HUSH for some of Alice’s KMD. Bob and Alice are strangers. Using BarterDEX, Bob sends his HUSH. As long as Alice sends her KMD within the agreed upon timeframe the exchange is complete. But if Alice fails to uphold her end of the agreement, Bob’s HUSH is returned to him.
 
 ### How do I get it?
 
