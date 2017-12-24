@@ -13,6 +13,7 @@ You can sign up on [Komodo's site](https://www.komodoplatform.com/en/technology/
 There are dozens of currencies that are supported including, but not limited to:
 HUSH, LTC, KMD,
 
+updated list: https://raw.githubusercontent.com/SuperNETorg/BarterDEX/master/assets/coins.json
 
 What kinds of fees apply?
 
