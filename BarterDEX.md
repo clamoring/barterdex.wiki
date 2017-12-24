@@ -20,7 +20,8 @@ What other exchanges exist?
 
 How do I use it?
 
-
+It's a fairly straightforward and intuitive UI.
+![Screenshot](https://imgur.com/a/l7fY4)
 
 How fast is it?
 
