@@ -19,7 +19,7 @@ As of the time of this writing: 888, ARC, ARG, BDL, BET, BLOCK, BOTS, BSD, BTA, 
 You can find the up to date list [here](https://raw.githubusercontent.com/SuperNETorg/BarterDEX/master/assets/coins.json). 
 
 ### How do I use it?
-Select 'to', select 'from. It's a very straightforward and intuitive UI. Here's an image of what you can expect.
+It's a very straightforward and intuitive UI. Here's an image of what you can expect.
 
 <img src=https://i.imgur.com/4n8ac1B.png>
 
