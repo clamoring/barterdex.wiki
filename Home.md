@@ -1,1 +1,3 @@
-place
+BARTERDEX
+
+BarterDEX is a decentralized cryptocurrency exchange (1) developed by Komodo, which supports HUSH and many other currencies. It allows you to exchange one cryptocurrency for another, just as you would exchange paper money in a currency exchange in an airport. It does this using a technology called Atomic Swaps. Atomic Swaps allow buyers and sellers to perform exchanges peer to peer (P2P) rather than through a centralized exchange. In the most simple terms, it acts as a sort of escrow.
